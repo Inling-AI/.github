@@ -20,7 +20,7 @@
 
 ## English
 
-**Inling Browser** (`v1.0.28.72`) is an ad-free mobile AI browser officially released on **Google Play for Android** (Chromium engine, package `net.inling.browser.global`), alongside an optional standalone **GeckoView APK** for Firefox add-ons and free betas on **iOS / iPadOS** (Apple TestFlight) and **HarmonyOS** (Huawei AppTest). It keeps the browser free of launch ads, pop-ups, and news feeds while supporting mobile browser extensions, built-in userscripts, 7-group end-to-end encrypted sync, Reader Mode, a built-in PDF viewer, and optional in-page AI with BYOK and a global shutoff switch. Desktop apps (macOS, Windows, Linux) and a next-generation AI learning platform are coming soon.
+**Inling Browser** is an ad-free mobile AI browser officially released on **Google Play for Android** (Chromium engine, package `net.inling.browser.global`, auto-updated via Google Play), alongside an optional standalone **GeckoView APK** for Firefox add-ons and free betas on **iOS / iPadOS** (Apple TestFlight) and **HarmonyOS** (Huawei AppTest). It keeps the browser free of launch ads, pop-ups, and news feeds while supporting mobile browser extensions, built-in userscripts, 7-group end-to-end encrypted sync, Reader Mode, a built-in PDF viewer, and optional in-page AI with BYOK and a global shutoff switch. Desktop apps (macOS, Windows, Linux) and a next-generation AI learning platform are coming soon.
 
 [**Get on Google Play**](https://play.google.com/store/apps/details?id=net.inling.browser.global) · [**All Downloads**](https://inling.app/download/) · [**Documentation & Compatibility**](https://github.com/Inling-AI/inling-browser-docs) · [**Changelog**](https://inling.app/changelog/) · [**Report an Issue**](https://github.com/Inling-AI/inling-browser-docs/issues/new?template=extension-compat.yml)
 
@@ -45,7 +45,7 @@ Community & support: [Discord](https://discord.gg/9d4DHqTQG) · [customer-suppor
 
 ## 简体中文
 
-**映灵浏览器（Inling Browser）**是一款面向 **Android、iOS / iPadOS 与鸿蒙 HarmonyOS** 的纯净 AI 移动浏览器：**海外 Android 正式版已上架 Google Play**（Chromium 内核，包名 `net.inling.browser.global`，当前海外版 `v1.0.28.72`），国内官网同步提供 **Android Chromium / GeckoView 双内核官方 APK**（当前国内版 `v1.0.29.81`）以及 **iOS / iPadOS（Apple TestFlight）**、**鸿蒙 HarmonyOS（华为 AppTest）** 免费体验。浏览器本身零广告、零开屏弹窗与零信息流，支持移动端扩展与用户脚本、7 组端到端加密同步、阅读模式与内置 PDF 阅读器，以及支持自带密钥（BYOK）和一键关闭的页内 AI。桌面版（macOS / Windows / Linux）与下一代 AI 学习平台即将推出。
+**映灵浏览器（Inling Browser）**是一款面向 **Android、iOS / iPadOS 与鸿蒙 HarmonyOS** 的纯净 AI 移动浏览器：**海外 Android 正式版已上架 Google Play**（Chromium 内核，包名 `net.inling.browser.global`，随商店自动更新），国内官网同步提供 **Android Chromium / GeckoView 双内核官方 APK**，以及 **iOS / iPadOS（Apple TestFlight）**、**鸿蒙 HarmonyOS（华为 AppTest）** 免费体验。浏览器本身零广告、零开屏弹窗与零信息流，支持移动端扩展与用户脚本、7 组端到端加密同步、阅读模式与内置 PDF 阅读器，以及支持自带密钥（BYOK）和一键关闭的页内 AI。桌面版（macOS / Windows / Linux）与下一代 AI 学习平台即将推出。
 
 [**前往下载**](https://www.inlingai.com/download/) · [**Google Play 正式版**](https://play.google.com/store/apps/details?id=net.inling.browser.global) · [**文档与兼容说明**](https://github.com/Inling-AI/inling-browser-docs/blob/main/README_CN.md) · [**更新日志**](https://www.inlingai.com/changelog/) · [**反馈问题**](https://github.com/Inling-AI/inling-browser-docs/issues/new?template=extension-compat.yml)
 
